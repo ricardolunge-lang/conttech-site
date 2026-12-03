@@ -564,82 +564,71 @@ FAQ = [
 ]
 
 def home():
-    svcs = "".join(f'<a class="sol rv" href="servicos.html#{k}"><span class="n">0{i+1}</span><span class="t">{t}</span>{I["arrow"]}</a>' for i,(k,t,d) in enumerate(SERVICOS))
-    feats = "".join(f'<div class="hf"><b>{t}</b><span>{d}</span></div>' for t,d in DIFERENCIAIS[:3])
-    badges = "".join(f'<div class="badge rv"><span class="ico">{I[ic]}</span><b>{t}</b></div>' for ic,t in [("shield","Ética e transparência"),("zap","Atendimento ágil"),("cloud","Contabilidade digital"),("chat","Suporte próximo")])
+    bento = ""
+    for i,(k,t,d) in enumerate(SERVICOS):
+        cls = "bx big" if i==0 else ("bx wide" if i==4 else ("bx span2" if i==3 else "bx"))
+        bento += f'<a class="{cls} rv" href="servicos.html#{k}"><span class="n">0{i+1}</span><h3>{t}</h3><p>{d}</p><span class="go">Saiba mais {I["right"]}</span></a>'
+    steps = "".join(f'<div class="stp rv"><span class="n">0{i+1}</span><h3>{t}</h3><p>{d}</p></div>' for i,(t,d) in enumerate(DIFERENCIAIS))
     clientes = "".join(f'<a {ext(u)}>{n}</a>' for n,u in CLIENTES)
     faq = "".join(f'<details class="qa rv"><summary>{q}<span class="pm"></span></summary><p>{a}</p></details>' for q,a in FAQ)
     body = f"""
-<section class="h3ro"><div class="h3ro-box">
-  <video autoplay muted loop playsinline poster="img/hero.webp"><source src="img/hero.mp4" type="video/mp4"></video>
-  <div class="h3ro-in wrap">
-    <span class="pill rv">Contabilidade consultiva em Joinville/SC</span>
-    <h1 class="rv">Muito mais que contabilidade. Soluções completas para a sua empresa.</h1>
-    <div class="hero-actions rv"><a class="btn btn-white" {ext(WA)}>Entre em contato {I["right"]}</a><a class="btn btn-ghost" href="servicos.html">Conheça os serviços</a></div>
-    <div class="hf-row rv">{feats}</div>
+<section class="hx"><div class="wrap hx-grid">
+  <div class="hx-text">
+    <span class="eyebrow rv">Contabilidade consultiva em Joinville/SC</span>
+    <h1 class="rv">Muito mais que contabilidade. <span class="serif">Soluções completas</span> para a sua empresa.</h1>
+    <p class="lead rv">Contabilidade personalizada para reduzir custos, otimizar processos e fazer o seu negócio crescer com segurança.</p>
+    <div class="hero-actions rv"><a class="btn btn-accent" {ext(WA)}>Entre em contato {I["right"]}</a><a class="btn btn-line" href="servicos.html">Nossos serviços</a></div>
+    <div class="hx-mini rv"><div><b>2012</b><span>Desde</span></div><div><b>5</b><span>Áreas de assessoria</span></div><div><b>{len(CLIENTES)}+</b><span>Empresas parceiras</span></div></div>
+  </div>
+  <div class="hx-media rv">
+    <video autoplay muted loop playsinline poster="img/hero.webp"><source src="img/hero.mp4" type="video/mp4"></video>
+    <div class="hx-float f1"><span class="ico">{I["shield"]}</span><span><b>100%</b><small>Equipe qualificada</small></span></div>
+    <a class="hx-float f2" href="portal.html"><span class="ico">{I["user"]}</span><span><b>Portal do Cliente</b><small>Acesse 24h por dia</small></span></a>
   </div>
 </div></section>
 
-<section class="exp"><div class="wrap">
-  <span class="eyebrow">Experiência comprovada</span>
-  <h2 class="big rv">Desde 2012 transformando a gestão contábil de empresas de Joinville e região.</h2>
-  <div class="counters">
-    <div class="rv"><b data-count="2012">2012</b><span>Ano de fundação</span></div>
-    <div class="rv"><b>{len(CLIENTES)}+</b><span>Empresas parceiras no site</span></div>
-    <div class="rv"><b>5</b><span>Áreas de assessoria</span></div>
-    <div class="rv"><b>100%</b><span>Equipe qualificada</span></div>
-  </div>
-</div></section>
-
-<section class="soft"><div class="wrap split">
-  <div class="rv">
-    <span class="eyebrow">Por que a Conttech?</span>
-    <h2>Assessoria prática que dá ritmo ao crescimento do seu negócio</h2>
-    <p>Fundada com o ideal de ser o diferencial do mercado contábil, a Conttech construiu uma relação sólida de confiança com clientes e parceiros, oferecendo recursos técnicos, praticidade, transparência, comprometimento e responsabilidade nas informações e soluções.</p>
-    <ul class="ticks">{"".join(f"<li>{I['shield']}<span><b>{t}</b> {d}</span></li>" for t,d in DIFERENCIAIS)}</ul>
-    <a class="btn btn-accent" href="sobre.html">Sobre a Conttech {I["right"]}</a>
-  </div>
-  <div class="split-img rv"><img src="img/sobre.webp" alt="Mesa de trabalho com notebook e calculadora" loading="lazy"></div>
-</div>
-<div class="wrap badges">{badges}</div></section>
-
-<section><div class="wrap split rev">
-  <div class="split-img rv"><img src="img/hero.webp" alt="Equipe trabalhando no escritório" loading="lazy"></div>
-  <div class="rv">
-    <span class="eyebrow">O que fazemos</span>
-    <h2>Transformamos números em decisões seguras</h2>
-    <p>Visão: ser referência em Joinville e Região como uma empresa prestadora de serviços contábeis atual, tecnológica e comprometida com seus valores.</p>
-    <div class="bars" style="margin:30px 0">
-      <div class="bar"><label>Disponibilidade <span>100%</span></label><div class="t"><i></i></div></div>
-      <div class="bar"><label>Organização <span>100%</span></label><div class="t"><i></i></div></div>
-      <div class="bar"><label>Iniciativa <span>100%</span></label><div class="t"><i></i></div></div>
-    </div>
-    <a class="btn btn-accent" {ext(WA)}>Comece uma conversa {I["right"]}</a>
-  </div>
-</div></section>
-
-<section class="navy"><div class="wrap sol-wrap">
-  <div>
-    <span class="eyebrow">Nossos serviços</span>
-    <h2>Soluções que toda empresa precisa ter</h2>
-    <p>Da abertura ao planejamento tributário, acompanhamos cada etapa com qualidade e proximidade.</p>
-    <a class="btn btn-white" href="servicos.html" style="margin-top:28px">Ver todos os serviços {I["right"]}</a>
-  </div>
-  <div class="sols">{svcs}</div>
+<section class="quick"><div class="wrap quick-grid">
+  <a class="q rv" href="portal.html"><span class="ico">{I["user"]}</span><span><b>Portal do Cliente</b><small>Documentos e guias</small></span>{I["arrow"]}</a>
+  <a class="q rv" href="aplicativo.html"><span class="ico">{I["phone"]}</span><span><b>Aplicativo</b><small>Android e iPhone</small></span>{I["arrow"]}</a>
+  <a class="q rv" href="emissor.html"><span class="ico">{I["receipt"]}</span><span><b>Emissor de Notas</b><small>Emita sua nota fiscal</small></span>{I["arrow"]}</a>
+  <a class="q rv" {ext(DAS)}><span class="ico">{I["doc"]}</span><span><b>DAS / MEI</b><small>Guia do MEI na Receita</small></span>{I["arrow"]}</a>
 </div></section>
 
 <section><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow">Área do Cliente</span><h2>Sua contabilidade online e sempre à mão</h2></div><p>Portal, aplicativo e emissor de notas fiscais para você resolver tudo sem sair da empresa.</p></div>
-  {area_cards()}
+  <div class="center-head"><span class="eyebrow">Nossos serviços</span><h2>Tudo o que a sua empresa precisa, <span class="serif">em um só lugar</span></h2></div>
+  <div class="bento">{bento}</div>
+</div></section>
+
+<section class="navy"><div class="wrap">
+  <div class="center-head light"><span class="eyebrow">Nossos diferenciais</span><h2>Como a Conttech faz a diferença no seu dia a dia</h2></div>
+  <div class="stps">{steps}</div>
+</div></section>
+
+<section><div class="wrap ab">
+  <div class="ab-imgs rv">
+    <img class="i1" src="img/sobre.webp" alt="Mesa de trabalho com notebook e calculadora" loading="lazy">
+    <img class="i2" src="img/hero.webp" alt="Equipe no escritório" loading="lazy">
+    <div class="ab-tag"><b>2012</b><span>Ano de fundação</span></div>
+  </div>
+  <div class="rv">
+    <span class="eyebrow">Sobre nós</span>
+    <h2 style="margin:18px 0 20px">Uma relação de <span class="serif">confiança</span> construída ano após ano</h2>
+    <p style="color:var(--ink-2);margin-bottom:16px">A Conttech Contadores Associados nasceu com o ideal de ser o diferencial do mercado contábil, oferecendo recursos técnicos, praticidade, transparência, comprometimento e responsabilidade nas informações e soluções.</p>
+    <div class="mv">
+      <div><b>Missão</b><p>Atendimento eficaz, ágil, profissional e ético, para que todo cliente empreendedor prospere em seus negócios.</p></div>
+      <div><b>Visão</b><p>Ser referência em Joinville e Região como empresa contábil atual, tecnológica e comprometida com seus valores.</p></div>
+    </div>
+    <a class="btn btn-dark" href="sobre.html">Conheça a Conttech {I["right"]}</a>
+  </div>
 </div></section>
 
 <section class="soft"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow">Nossos clientes</span><h2>Empresas que confiam na Conttech</h2></div><p>Atendemos empresas de diversos portes e segmentos em Joinville e região.</p></div>
-  <div class="clients rv">{clientes}</div>
+  <div class="center-head"><span class="eyebrow">Nossos clientes</span><h2>Empresas que confiam na Conttech</h2></div>
+  <div class="clients center rv">{clientes}</div>
 </div></section>
 
-<section><div class="wrap faq-wrap">
-  <div><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas que nossos clientes fazem</h2><p style="margin-top:16px;color:var(--ink-2)">Não encontrou a sua? Fale com a gente pelo WhatsApp.</p></div>
+<section><div class="wrap faq-c">
+  <div class="center-head"><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas que nossos clientes fazem</h2></div>
   <div class="faq">{faq}</div>
 </div></section>
 """ + cta()
