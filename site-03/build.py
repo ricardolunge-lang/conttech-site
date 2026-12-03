@@ -295,6 +295,18 @@ def write(name, title, desc, active, body):
     print("ok", name)
 
 # ---------------------------------------------------------------- páginas
+def photo_cta():
+    return f"""
+<section class="pcta"><div class="pcta-box">
+  <img src="img/hero.webp" alt="" loading="lazy">
+  <div class="pcta-in rv">
+    <span class="pill">✦ Fale com a gente</span>
+    <h2>Pronto para acelerar o crescimento da sua empresa?</h2>
+    <p>Conte com contadores experientes para superar desafios, aproveitar oportunidades e crescer com segurança.</p>
+    <a class="pbtn" {ext(WA)}>Agendar uma conversa <span>{I["arrow"]}</span></a>
+  </div>
+</div></section>"""
+
 def home():
     ticker = "".join(f"<span>{s}</span>" for s in SLOGANS * 2)
     feats = "".join(f'''<div class="feat rv"><div class="num">0{i+1}</div><h3>{t}</h3><p>{d}</p></div>''' for i,(t,d) in enumerate(DIFERENCIAIS))
@@ -622,6 +634,14 @@ def home():
   </div>
 </div></section>
 
+
+<section id="socios"><div class="wrap">
+  <div class="center-head"><span class="eyebrow">Quem está por trás da Conttech</span><h2>Os sócios que cuidam da <span class="serif">sua empresa</span></h2><p style="margin-top:14px;color:var(--ink-2)">Contadores que acompanham de perto cada cliente, com experiência, ética e compromisso com resultados.</p></div>
+  <div class="team">
+    <div class="tm rv"><div class="tm-wrap"><div class="tm-ph"><img src="img/socio-1.webp" alt="Sócio da Conttech" loading="lazy" onerror="this.style.display='none'"><span class="ini">S1</span></div><a class="tm-btn" {ext(WA)} aria-label="Falar com o sócio">{I["arrow"]}</a></div><p><b>Nome do Sócio</b> <span>– Sócio-fundador · Contador</span></p></div>
+    <div class="tm rv"><div class="tm-wrap"><div class="tm-ph"><img src="img/socio-2.webp" alt="Sócio da Conttech" loading="lazy" onerror="this.style.display='none'"><span class="ini">S2</span></div><a class="tm-btn" {ext(WA)} aria-label="Falar com o sócio">{I["arrow"]}</a></div><p><b>Nome do Sócio</b> <span>– Sócio · Contador</span></p></div>
+  </div>
+</div></section>
 <section class="soft"><div class="wrap">
   <div class="center-head"><span class="eyebrow">Nossos clientes</span><h2>Empresas que confiam na Conttech</h2></div>
   <div class="clients center rv">{clientes}</div>
@@ -631,7 +651,7 @@ def home():
   <div class="center-head"><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas que nossos clientes fazem</h2></div>
   <div class="faq">{faq}</div>
 </div></section>
-""" + cta()
+""" + photo_cta()
     write("index.html", "Conttech Contadores Associados | Contabilidade em Joinville/SC",
           "Escritório de contabilidade em Joinville/SC desde 2012.", "home", body)
 
