@@ -1,584 +1,180 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conttech Contadores Associados | Contabilidade em Joinville/SC</title>
-<meta name="description" content="Conttech Contadores Associados: assessoria contábil, fiscal, trabalhista e legal em Joinville/SC desde 2012.">
+<meta name="description" content="Escritório de contabilidade em Joinville/SC desde 2012. Assessoria contábil, fiscal, trabalhista, legal e abertura de empresas.">
+<meta name="theme-color" content="#f6f6f3">
+<link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
---navy:#070b2e; --navy2:#0d1450; --blue:#1d3fd8; --blue2:#2563eb; --cyan:#0ea5e9; --sky:#e8f1ff;
---ink:#0f172a; --muted:#5b6478; --line:#e5e9f2; --bg:#f5f7fc; --white:#fff;
---grad:linear-gradient(135deg,#0ea5e9 0%,#1d4ed8 50%,#3730a3 100%);
---r:22px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.container{width:min(1200px,100% - 32px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:.25s;cursor:pointer;border:0}
-.btn-primary{white-space:nowrap;background:var(--grad);color:#fff;box-shadow:0 10px 30px -8px rgba(37,99,235,.6)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px -8px rgba(37,99,235,.75)}
-.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px)}
-.btn-ghost:hover{background:rgba(255,255,255,.16)}
-.btn .arrow{width:28px;height:28px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;margin-right:-10px}
-.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;font-size:13px;font-weight:600;background:var(--sky);color:var(--blue)}
-.tag.dark{background:rgba(255,255,255,.08);color:#cfe0ff;border:1px solid rgba(255,255,255,.14)}
-.tag i{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
-h2.title{font-size:clamp(30px,4.2vw,48px);line-height:1.12;letter-spacing:-.03em;font-weight:800;margin:16px 0 14px}
-.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--muted);font-size:17px;max-width:620px}
-section{padding:110px 0}
-.center{text-align:center}.center .lead{margin-inline:auto}
-
-.topbar{background:var(--navy);color:#aab4d6;font-size:13px}
-.topbar .container{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
-.topbar span{display:inline-flex;align-items:center;gap:6px;margin-right:20px}
-.topbar svg{width:14px;height:14px;color:var(--cyan)}
-
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.logo-img{height:46px;width:auto}
-.logo-foot{display:inline-block;background:#fff;border-radius:14px;padding:10px 14px}
-header .menu{background:var(--bg);border-color:var(--line)}
-header .menu a{color:#334155}header .menu a:hover{background:#fff;color:var(--blue)}
-header .pill-link{color:var(--navy2);border-color:var(--line)}
-header .burger{color:var(--navy2)}
-header .mobile-menu a{color:#334155;border-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{display:flex;align-items:center;gap:10px;color:#fff}
-.logo-mark{width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:18px;box-shadow:0 0 24px rgba(14,165,233,.5)}
-.logo b{display:block;font-size:20px;letter-spacing:-.02em;line-height:1}
-.logo small{font-size:9.5px;letter-spacing:.18em;color:#8ea3d8;text-transform:uppercase}
-.menu{display:flex;gap:4px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);padding:5px;border-radius:999px}
-.menu a{white-space:nowrap;color:#c9d3f0;font-size:14px;font-weight:500;padding:8px 15px;border-radius:999px;transition:.2s}
-.menu a:hover{background:rgba(255,255,255,.1);color:#fff}
-.nav-right{display:flex;gap:10px;align-items:center}
-.pill-link{white-space:nowrap;color:#c9d3f0;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14)}
-.pill-link:hover{color:#fff;border-color:rgba(255,255,255,.35)}
-.dropdown{position:relative}
-.dropdown-menu{position:absolute;right:0;top:calc(100% + 10px);background:#fff;border-radius:16px;padding:8px;min-width:220px;box-shadow:0 20px 50px -10px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(-6px);transition:.2s}
-.dropdown:hover .dropdown-menu,.dropdown:focus-within .dropdown-menu{opacity:1;visibility:visible;transform:none}
-.dropdown-menu a{display:block;padding:10px 14px;border-radius:10px;font-size:14px;color:var(--ink);font-weight:500}
-.dropdown-menu a:hover{background:var(--sky);color:var(--blue)}
-.burger{display:none;background:none;border:0;color:#fff;cursor:pointer}
-.mobile-menu{display:none}
-
-.hero{position:relative;background:var(--navy);color:#fff;padding:90px 0 130px;overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
-radial-gradient(60% 55% at 50% 0%,rgba(37,99,235,.55),transparent 70%),
-radial-gradient(40% 40% at 85% 70%,rgba(14,165,233,.25),transparent 70%),
-radial-gradient(35% 35% at 10% 80%,rgba(55,48,163,.4),transparent 70%)}
-.hero .beams{position:absolute;inset:auto 0 0 0;height:60%;z-index:-1;background:repeating-linear-gradient(90deg,rgba(96,165,250,.0) 0 38px,rgba(96,165,250,.13) 38px 40px);mask-image:linear-gradient(to top,#000,transparent)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
-.hero h1{font-size:clamp(40px,6vw,72px);line-height:1.04;letter-spacing:-.04em;font-weight:800;margin:22px 0}
-.hero h1 .grad-text{background:linear-gradient(90deg,#7dd3fc,#60a5fa,#a5b4fc);-webkit-background-clip:text;background-clip:text}
-.hero p.lead{color:#b4c0e4}
-.hero-cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
-.hero-trust{display:flex;align-items:center;gap:18px;margin-top:44px;color:#9fb0dc;font-size:14px}
-.avatars{display:flex}
-.avatars span{width:38px;height:38px;border-radius:50%;border:2px solid var(--navy);margin-left:-10px;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff}
-.avatars span:first-child,.avatars img:first-child{margin-left:0}
-.avatars img{width:42px;height:42px;border-radius:50%;border:2px solid var(--navy);margin-left:-12px;object-fit:cover}
-.hero-trust b{color:#fff;font-size:22px;display:block;line-height:1}
-
-.mock{position:relative;height:520px}
-.glass{position:absolute;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(18px);border-radius:var(--r);padding:20px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
-.card-main{inset:40px 30px 40px 40px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04))}
-.card-main .h{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#b4c0e4}
-.card-main .big{font-size:38px;font-weight:800;letter-spacing:-.03em;margin:6px 0 2px}
-.up{color:#4ade80;font-size:13px;font-weight:600}
-.bars{display:flex;align-items:flex-end;gap:10px;height:170px;margin-top:26px}
-.bars i{flex:1;border-radius:10px 10px 4px 4px;background:rgba(255,255,255,.12)}
-.bars i.on{background:var(--grad);box-shadow:0 0 24px rgba(37,99,235,.6)}
-.months{display:flex;justify-content:space-between;font-size:11px;color:#8c9acb;margin-top:10px}
-.mini-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-.mini{background:rgba(255,255,255,.06);border-radius:14px;padding:12px 14px;font-size:12px;color:#b4c0e4}
-.mini b{display:block;color:#fff;font-size:17px}
-.float-1{top:0;right:-10px;width:210px;animation:float 6s ease-in-out infinite}
-.float-2{bottom:0;left:-20px;width:240px;background:#fff;color:var(--ink);animation:float 7s ease-in-out infinite reverse}
-.float-1 .ring{width:62px;height:62px;border-radius:50%;background:conic-gradient(#38bdf8 0 94%,rgba(255,255,255,.12) 0);display:grid;place-items:center;float:left;margin-right:12px}
-.float-1 .ring span{width:48px;height:48px;border-radius:50%;background:#101a5c;display:grid;place-items:center;font-weight:800;font-size:13px}
-.float-1 p{font-size:12px;color:#b4c0e4;line-height:1.4}
-.float-1 p b{color:#fff;display:block;font-size:14px}
-.float-2 .row{display:flex;gap:12px;align-items:center}
-.float-2 .ic{width:40px;height:40px;border-radius:12px;background:var(--sky);display:grid;place-items:center;color:var(--blue);flex:none}
-.float-2 small{color:var(--muted);font-size:12px}
-.float-2 b{font-size:14px;display:block;line-height:1.3}
-@keyframes float{50%{transform:translateY(-14px)}}
-.photo-main{position:absolute;inset:40px 30px 40px 40px;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 40px 80px -20px rgba(0,0,0,.6)}
-.photo-main img{width:100%;height:100%;object-fit:cover}
-.photo-main::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,11,46,.55))}
-.about-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
-.nthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.5s}
-.ncard:hover .nthumb img{transform:scale(1.05)}
-.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;opacity:.45;filter:saturate(.8)}
-.hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(7,11,46,.96) 0%,rgba(7,11,46,.8) 45%,rgba(7,11,46,.45) 100%)}
-.hero{padding:110px 0 150px}
-.hero::before{z-index:-1;opacity:.7}
-
-.strip{margin-top:-60px;position:relative;z-index:2}
-.strip .box{background:var(--grad);border-radius:28px;padding:34px 44px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#fff;box-shadow:0 30px 60px -20px rgba(29,78,216,.55);flex-wrap:wrap}
-.strip h3{font-size:clamp(19px,2.2vw,25px);font-weight:700;letter-spacing:-.02em;max-width:640px}
-.strip .btn{background:#fff;color:var(--navy2)}
-.strip .btn:hover{transform:translateY(-2px)}
-
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:70px}
-.stat{padding:8px 0;border-left:2px solid var(--line);padding-left:22px}
-.stat b{font-size:44px;font-weight:800;letter-spacing:-.04em;display:block;line-height:1.1}
-.stat b sup{color:var(--blue2);font-size:26px}
-.stat>span{color:var(--muted);font-size:14.5px}
-
-.diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
-.dcard{border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;background:#fff;transition:.3s;position:relative;overflow:hidden}
-.dcard:hover{transform:translateY(-6px);box-shadow:0 30px 50px -25px rgba(29,78,216,.35);border-color:transparent}
-.dcard.featured{background:var(--grad);color:#fff;border-color:transparent}
-.dcard.featured p{color:#dbe6ff}
-.dcard.featured .icon{background:rgba(255,255,255,.18);color:#fff}
-.icon{width:54px;height:54px;border-radius:16px;background:var(--sky);color:var(--blue);display:grid;place-items:center;margin-bottom:26px}
-.icon svg{width:26px;height:26px}
-.dcard h3{font-size:19px;margin-bottom:10px;letter-spacing:-.01em}
-.dcard p{color:var(--muted);font-size:15px}
-
-.services{background:var(--bg)}
-.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
-.svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:56px}
-.svc{grid-column:span 2;background:#fff;border-radius:var(--r);padding:32px;border:1px solid var(--line);display:flex;flex-direction:column;transition:.3s}
-.svc:nth-child(4),.svc:nth-child(5){grid-column:span 3}
-.svc:hover{box-shadow:0 30px 50px -25px rgba(15,23,42,.25);transform:translateY(-4px)}
-.svc .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:22px}
-.svc .num{font-size:13px;color:#9aa3b8;font-weight:600}
-.svc h3{font-size:21px;letter-spacing:-.02em;margin-bottom:10px}
-.svc p{color:var(--muted);font-size:15px;flex:1}
-.svc a.more{margin-top:22px;font-weight:600;color:var(--blue);font-size:14px;display:inline-flex;gap:6px;align-items:center}
-.svc a.more:hover{gap:10px}
-
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.about-visual{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--navy);isolation:isolate;padding:36px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
-.about-visual::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,11,46,.1) 30%,rgba(7,11,46,.92)),radial-gradient(70% 60% at 30% 20%,rgba(37,99,235,.7),transparent 70%),radial-gradient(50% 50% at 90% 90%,rgba(14,165,233,.45),transparent 70%)}
-.about-visual .grid-bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%)}
-.since{font-size:120px;font-weight:800;letter-spacing:-.06em;line-height:.9;background:linear-gradient(180deg,#fff,rgba(255,255,255,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
-.about-visual p{color:#b4c0e4;margin-top:10px}
-.about-badge{position:absolute;top:30px;right:30px;background:#fff;color:var(--ink);border-radius:18px;padding:16px 20px;font-size:13px;box-shadow:0 20px 40px -15px rgba(0,0,0,.4)}
-.about-badge b{font-size:26px;display:block;color:var(--blue);line-height:1.1}
-.about-text p{color:var(--muted);font-size:16.5px;margin-bottom:16px}
-.about-text p strong{color:var(--ink)}
-.mvv{display:grid;gap:14px;margin-top:30px}
-.mv{display:flex;gap:18px;padding:20px 22px;border-radius:18px;border:1px solid var(--line);transition:.25s}
-.mv:hover{border-color:#bcd0ff;background:#fafcff}
-.mv .icon{margin:0;flex:none;width:46px;height:46px;border-radius:14px}
-.mv h4{font-size:16px;margin-bottom:4px}
-.mv p{font-size:14.5px;margin:0;color:var(--muted)}
-.skills{display:grid;grid-template-columns:1fr 1fr;gap:16px 30px;margin-top:28px}
-.skill span{display:flex;justify-content:space-between;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
-.skill i{display:block;height:6px;border-radius:9px;background:var(--grad)}
-
-.news{background:var(--bg)}
-.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
-.ncard{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);transition:.3s;display:flex;flex-direction:column}
-.ncard:hover{transform:translateY(-5px);box-shadow:0 30px 50px -25px rgba(15,23,42,.25)}
-.nthumb{aspect-ratio:16/9;position:relative;display:grid;place-items:center;color:#fff;overflow:hidden}
-.nthumb svg{width:56px;height:56px;opacity:.9}
-.nthumb .cat{z-index:1;position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);color:var(--ink);font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px}
-.nbody{padding:24px;display:flex;flex-direction:column;flex:1}
-.nbody time{font-size:13px;color:#9aa3b8;font-weight:500}
-.nbody h3{font-size:18px;line-height:1.35;margin:8px 0 10px;letter-spacing:-.01em}
-.nbody p{font-size:14.5px;color:var(--muted);flex:1}
-.nbody a{margin-top:18px;font-weight:600;color:var(--blue);font-size:14px}
-
-.logos{margin-top:50px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.track{display:flex;gap:18px;width:max-content;animation:scroll 35s linear infinite}
-.logos:hover .track{animation-play-state:paused}
-.lg{width:210px;height:96px;border-radius:18px;border:1px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:20px;color:#9aa3b8;background:#fff;letter-spacing:-.01em;transition:.25s}
-.lg:hover{color:var(--blue);border-color:#bcd0ff}
-@keyframes scroll{to{transform:translateX(calc(-50% - 9px))}}
-
-.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.qcard{border-radius:var(--r);padding:28px;background:var(--navy);color:#fff;position:relative;overflow:hidden;transition:.3s;isolation:isolate;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
-.qcard::after{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;background:var(--grad);filter:blur(40px);opacity:.55;z-index:-1;transition:.4s}
-.qcard:hover::after{opacity:.9;transform:scale(1.2)}
-.qcard:hover{transform:translateY(-4px)}
-.qcard h4{font-size:19px;margin-top:20px}
-.qcard p{font-size:14px;color:#aab4d6}
-.qcard .icon{background:rgba(255,255,255,.1);color:#7dd3fc;margin:0}
-
-.contact{background:var(--navy);color:#fff;position:relative;overflow:hidden;isolation:isolate}
-.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 60% at 0% 0%,rgba(37,99,235,.45),transparent 70%),radial-gradient(40% 50% at 100% 100%,rgba(14,165,233,.3),transparent 70%)}
-.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
-.contact .lead{color:#b4c0e4}
-.cinfo{display:grid;gap:14px;margin-top:34px}
-.ci{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:.25s}
-.ci:hover{background:rgba(255,255,255,.09)}
-.ci .icon{margin:0;background:var(--grad);color:#fff;width:46px;height:46px;border-radius:14px;flex:none}
-.ci small{color:#8ea3d8;font-size:12.5px;display:block}
-.ci b{font-size:15.5px;font-weight:600}
-form{background:#fff;color:var(--ink);border-radius:28px;padding:38px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
-form h3{font-size:24px;letter-spacing:-.02em;margin-bottom:6px}
-form>p{color:var(--muted);font-size:14.5px;margin-bottom:24px}
-.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.field{margin-bottom:14px}
-.field label{font-size:13px;font-weight:600;display:block;margin-bottom:6px}
-.field input,.field select,.field textarea{width:100%;font:inherit;font-size:15px;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);transition:.2s;color:var(--ink)}
-.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--blue2);background:#fff;box-shadow:0 0 0 4px rgba(37,99,235,.12)}
-.field textarea{min-height:110px;resize:vertical}
-form .btn{width:100%;justify-content:center;margin-top:6px}
-
-footer{background:#050821;color:#8b95bd;padding:70px 0 30px;font-size:14.5px}
-.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-footer h5{color:#fff;font-size:15px;margin-bottom:16px}
-footer ul{list-style:none;display:grid;gap:10px}
-footer a:hover{color:#fff}
-.social{display:flex;gap:10px;margin-top:20px}
-.social a{width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.12);display:grid;place-items:center;color:#c9d3f0}
-.social a:hover{background:var(--grad);border-color:transparent}
-.social svg{width:18px;height:18px}
-.fbottom{border-top:1px solid rgba(255,255,255,.08);margin-top:50px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
-
-.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#22c55e;display:grid;place-items:center;color:#fff;box-shadow:0 14px 30px -8px rgba(34,197,94,.7);transition:.25s}
-.wa:hover{transform:scale(1.08)}
-.wa svg{width:30px;height:30px}
-.wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:#22c55e;animation:pulse 2.2s infinite;z-index:-1}
-@keyframes pulse{to{transform:scale(1.7);opacity:0}}
-
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
-@media (max-width:1500px){.nav-right .pill-link{display:none}.menu a{padding:8px 12px}}
-.stat b span{font:inherit;color:inherit;display:inline;margin:0}
-@media (max-width:1080px){
-.menu,.nav-right .pill-link{display:none}
-.burger{display:block}
-.mobile-menu.open{display:grid;gap:4px;padding:10px 0 20px}
-.mobile-menu a{color:#c9d3f0;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.07);font-weight:500}
-.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
-.mock{height:480px;max-width:560px;width:100%;margin:0 auto}
-.diff-grid,.quick{grid-template-columns:1fr 1fr}
-.svc-grid{grid-template-columns:1fr 1fr}
-.svc,.svc:nth-child(4),.svc:nth-child(5){grid-column:span 1}
-.news-grid{grid-template-columns:1fr 1fr}
-.fgrid{grid-template-columns:1fr 1fr}
-.stats{grid-template-columns:1fr 1fr;gap:30px}
-}
-@media (max-width:640px){
-section{padding:76px 0}
-.topbar .hide-sm{display:none}
-.hero{padding:60px 0 120px}.mini-row{display:none}.mock{height:400px}
-.card-main{inset:50px 0 50px 0}
-.float-1{top:-20px;right:0;width:175px}.photo-main{inset:60px 0 40px 0}.float-2{left:0;width:220px}
-.diff-grid,.quick,.svc-grid,.news-grid,.fgrid,.frow,.skills{grid-template-columns:1fr}
-.strip .box{padding:28px}
-.about-visual{min-height:400px}
-.since{font-size:90px}
-form{padding:26px}
-.nav-right .btn{display:none}
-}
-.hero-grid{grid-template-columns:1fr}.hero-grid>div{max-width:760px}.hero-video{opacity:.75;filter:saturate(.9)}.hero{min-height:640px;display:flex;align-items:center}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="topbar">
-<div class="container">
-<div>
-<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contato@conttechca.com.br</span>
-<span class="hide-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Rua Urussanga, 1217, Bucarein, Joinville/SC</span>
+<div class="topbar"><div class="wrap">
+  <div class="tb-left">
+    <a href="mailto:contato@conttechca.com.br">contato@conttechca.com.br</a>
+    <a href="tel:+554735112387">(47) 3511-2387</a>
+    <span>Rua Urussanga, 1217, Bucarein, Joinville/SC, CEP 89202-400</span>
+  </div>
+  <div class="tb-left"><a href="http://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao" target="_blank" rel="noopener">DAS / MEI</a><a href="https://www.instagram.com/conttechca/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/ecforgcont/" target="_blank" rel="noopener">Facebook</a></div>
+</div></div>
+<header class="header" id="header"><div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="Conttech – início"><img src="img/logo.png" alt="Conttech Contadores Associados" width="144" height="40"></a>
+  <ul class="menu" id="menu">
+    <li><a href="index.html" class="active">Início</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="servicos.html">Serviços</a></li>
+    <li class="has-drop"><button type="button" aria-haspopup="true">Área do Cliente <svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 4.5 3 3 3-3"/></svg></button>
+      <div class="drop">
+        <a href="portal.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span><strong>Portal do Cliente</strong><small>Documentos, guias e solicitações</small></span></a>
+        <a href="aplicativo.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><span><strong>Aplicativo Conttech</strong><small>Android e iPhone</small></span></a>
+        <a href="emissor.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2v20l3-2 2 2 2-2 2 2 2-2 3 2V2l-3 2-2-2-2 2-2-2-2 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><span><strong>Emissor de Notas</strong><small>Emita suas notas fiscais</small></span></a>
+      </div>
+    </li>
+    <li><a href="links.html">Links Úteis</a></li>
+    <li><a href="trabalhe-conosco.html">Trabalhe Conosco</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a class="btn btn-dark" href="https://vip.acessorias.com/conttechcontadoresassociados" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg> Portal do Cliente</a>
+    <button class="burger" id="burger" aria-label="Abrir menu"><span></span></button>
+  </div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <span class="eyebrow rv">Escritório de contabilidade em Joinville/SC</span>
+  <h1 class="rv">Muito mais que contabilidade. <span class="serif">Soluções completas</span> para a sua empresa.</h1>
+  <div class="hero-row">
+    <p class="lead rv">Contabilidade consultiva e personalizada para reduzir custos, otimizar processos e fazer o seu negócio crescer com segurança.</p>
+    <div class="hero-actions rv">
+      <a class="btn btn-accent" href="https://api.whatsapp.com/send?phone=5547933895320&text=Ol%C3%A1,%20Conttech%20Contadores%20Associados!%20Encontrei%20seu%20contato%20no%20site." target="_blank" rel="noopener">Entre em contato <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-line" href="servicos.html">Nossos serviços</a>
+    </div>
+  </div>
+  <div class="hero-media rv">
+    <video autoplay muted loop playsinline poster="img/hero.webp"><source src="img/hero.mp4" type="video/mp4"></video>
+    <div class="hero-badge"><b>2012</b><span>Desde 2012 ao lado<br>de quem empreende</span></div>
+  </div>
+</div></section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Contabilidade Consultiva Personalizada</span><span>Reduza Custos e Otimize Processos</span><span>Cresça com Nossas Estratégias Financeiras</span><span>Transforme Sua Gestão Contábil</span><span>Resultados Concretos para o seu negócio</span><span>Contabilidade Consultiva Personalizada</span><span>Reduza Custos e Otimize Processos</span><span>Cresça com Nossas Estratégias Financeiras</span><span>Transforme Sua Gestão Contábil</span><span>Resultados Concretos para o seu negócio</span></div></div>
+
+<section><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Nossos diferenciais</span><h2>Credibilidade e qualidade em <span class="serif">cada detalhe</span></h2></div>
+    <p>Trabalhamos para que você tenha tempo, tranquilidade e números claros para decidir o futuro da sua empresa.</p>
+  </div>
+  <div class="grid-4"><div class="feat rv"><div class="num">01</div><h3>Otimização do tempo</h3><p>Com a contabilidade em boas mãos, os gestores podem se dedicar ao que importa: manter e conquistar clientes.</p></div><div class="feat rv"><div class="num">02</div><h3>Maior lucratividade</h3><p>Análise completa das principais causas de perdas da empresa, com medidas corretivas para melhorar o resultado.</p></div><div class="feat rv"><div class="num">03</div><h3>Redução de custos</h3><p>Menos gastos com pessoal administrativo e encargos trabalhistas, com a mesma qualidade de gestão.</p></div><div class="feat rv"><div class="num">04</div><h3>Suporte ágil e eficiente</h3><p>Orientação preventiva e apoio estratégico por reunião, e-mail, site e telefone, sempre que você precisar.</p></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap split">
+  <div class="split-img rv"><img src="img/sobre.webp" alt="Mesa de trabalho com notebook e calculadora" loading="lazy"></div>
+  <div class="rv">
+    <span class="eyebrow">Sobre nós</span>
+    <h2>Uma relação de <span class="serif">confiança</span> construída desde 2012</h2>
+    <p>A Conttech Contadores Associados nasceu com o ideal de ser o diferencial do mercado contábil. Ao longo dos anos, construímos uma relação sólida de confiança com clientes e parceiros, oferecendo recursos técnicos, praticidade, transparência, comprometimento e responsabilidade nas informações e soluções.</p>
+    <p><b>Missão:</b> realizar um atendimento eficaz, ágil, profissional e ético, para que todo cliente empreendedor prospere em seus negócios.</p>
+    <div class="stats"><div><b>2012</b><span>Ano de fundação</span></div><div><b>5</b><span>Áreas de assessoria</span></div><div><b>100%</b><span>Equipe qualificada</span></div></div>
+    <a class="btn btn-dark" href="sobre.html">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Nossos serviços</span><h2>Tudo o que a sua empresa precisa, <span class="serif">em um só lugar</span></h2></div>
+    <p>Da abertura ao planejamento tributário, acompanhamos cada etapa com qualidade e proximidade.</p>
+  </div>
+  <div class="svc-list"><a class="svc rv" href="servicos.html#contabil"><span class="n">01</span><h3>Assessoria Contábil</h3><p>Procedimentos contábeis na elaboração de balanços, demonstrativos financeiros, relatórios gerenciais e índices de desempenho do negócio, dando base segura para a tomada de decisão do empreendedor.</p><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="svc rv" href="servicos.html#trabalhista"><span class="n">02</span><h3>Assessoria Trabalhista</h3><p>Gestão do corpo funcional da sua empresa, cuidando de todo o processo de admissão, manutenção e demissão, com acompanhamento preventivo para evitar passivos trabalhistas.</p><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="svc rv" href="servicos.html#legal"><span class="n">03</span><h3>Assessoria Legal</h3><p>Análise, estudo e execução da abertura de empresas, com indicação do melhor enquadramento tributário, viabilidade do negócio, pesquisa de mercado, gestão financeira e caminhos para otimizar custos e gerar receitas.</p><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="svc rv" href="servicos.html#fiscal"><span class="n">04</span><h3>Assessoria Fiscal</h3><p>Assessoria para um planejamento tributário eficiente, com foco em economia de impostos, custos e despesas ao longo de toda a vida da empresa.</p><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="svc rv" href="servicos.html#abertura"><span class="n">05</span><h3>Abertura de Empresa</h3><p>Abertura, alteração contratual e fechamento de empresas. Conduzimos você por todo o processo burocrático, do registro à regularização.</p><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Área do Cliente</span><h2>Sua contabilidade, <span class="serif">online</span> e sempre à mão</h2></div>
+    <p>Portal, aplicativo e emissor de notas fiscais para você resolver tudo sem sair da empresa.</p>
+  </div>
+  
+<div class="cards-3">
+  <a class="acard feature rv" href="portal.html">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+    <h3>Portal do Cliente</h3>
+    <p>Acesse documentos, guias de impostos, folha de pagamento e envie solicitações para a nossa equipe, 24 horas por dia.</p>
+    <span class="go">Acessar o portal <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+  <a class="acard rv" href="aplicativo.html">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+    <h3>Aplicativo Conttech</h3>
+    <p>Tudo o que está no portal, na palma da mão. Disponível para Android e iPhone.</p>
+    <span class="go">Baixar o aplicativo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+  <a class="acard rv" href="emissor.html">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2v20l3-2 2 2 2-2 2 2 2-2 3 2V2l-3 2-2-2-2 2-2-2-2 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
+    <h3>Emissor de Notas</h3>
+    <p>Emita suas notas fiscais de forma simples e rápida, direto pelo navegador.</p>
+    <span class="go">Emitir nota fiscal <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
 </div>
-<div><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(47) 3511-2387</span></div>
-</div>
-</div>
-<header>
-<div class="container">
-<div class="nav">
-<a href="#inicio" class="logo" aria-label="Conttech Contadores Associados">
-<img src="img/logo.png" alt="Conttech Contadores Associados" class="logo-img">
-</a>
-<nav class="menu">
-<a href="#inicio">Home</a>
-<a href="#sobre">Sobre nós</a>
-<a href="#servicos">Serviços</a>
-<a href="#noticias">Notícias</a>
-<a href="#links">Links</a>
-<a href="#trabalhe">Trabalhe conosco</a>
-<a href="#contato">Contato</a>
-</nav>
-<div class="nav-right">
-<a href="#links" class="pill-link">DAS / MEI</a>
-<a href="#links" class="pill-link">Coworking</a>
-<div class="dropdown">
-<a href="#" class="btn btn-primary" style="padding:10px 18px">Área do Cliente
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
-<div class="dropdown-menu">
-<a href="#">Portal do Cliente</a>
-<a href="#">Envio de Documentos</a>
-<a href="#">Emissão de Guias</a>
-</div>
-</div>
-<button class="burger" aria-label="Abrir menu" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">
-<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-</button>
-</div>
-</div>
-<nav class="mobile-menu" onclick="this.classList.remove('open')">
-<a href="#inicio">Home</a><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#noticias">Notícias</a>
-<a href="#links">Links</a><a href="#links">DAS / MEI</a><a href="#links">Coworking</a><a href="#trabalhe">Trabalhe conosco</a><a href="#contato">Contato</a><a href="#">Área do Cliente</a>
-</nav>
-</div>
-</header>
-<!-- HERO -->
-<section class="hero" id="inicio">
-<video class="hero-video" autoplay muted loop playsinline preload="auto"><source src="img/hero.mp4" type="video/mp4"></video>
-<div class="hero-shade"></div>
-<div class="beams"></div>
-<div class="container hero-grid">
-<div class="reveal">
-<span class="tag dark"><i></i>Contabilidade em Joinville desde 2012</span>
-<h1>Cresça com nossas <span class="grad-text">estratégias financeiras</span></h1>
-<p class="lead">Estratégias para expansão e desenvolvimento empresarial. Contabilidade, fiscal, trabalhista e legal em um só lugar, com tecnologia e atendimento próximo.</p>
-<div class="hero-cta">
-<a href="#contato" class="btn btn-primary">Entre em contato <span class="arrow">→</span></a>
-<a href="#servicos" class="btn btn-ghost">Conheça os serviços</a>
-</div>
-<div class="hero-trust">
-<div class="avatars">
-<img src="img/avatar-1.webp" alt="Cliente Conttech"><img src="img/avatar-2.webp" alt="Cliente Conttech"><img src="img/avatar-3.webp" alt="Cliente Conttech"><img src="img/avatar-4.webp" alt="Cliente Conttech">
-</div>
-<div><b>+14 anos</b>de confiança com empresas da região</div>
-</div>
-</div>
-</div>
-</section>
-<div class="strip">
-<div class="container">
-<div class="box reveal">
-<h3>Muito mais que contabilidade: soluções completas para sua empresa.</h3>
-<a href="#contato" class="btn">Fale com um contador →</a>
-</div>
-</div>
-</div>
-<!-- DIFERENCIAIS -->
-<section id="diferenciais" style="padding-top:100px">
-<div class="container">
-<div class="center reveal">
-<span class="tag"><i></i>Nossos diferenciais</span>
-<h2 class="title">A credibilidade que você procura,<br>com a <span class="grad-text">qualidade que você precisa</span></h2>
-</div>
-<div class="diff-grid">
-<article class="dcard reveal">
-<div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-<h3>Otimização do tempo</h3>
-<p>Ao contratar nossos serviços, os gestores passam a focar seu tempo na manutenção e captação de clientes.</p>
-</article>
-<article class="dcard featured reveal">
-<div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-<h3>Maior lucratividade</h3>
-<p>Realizamos uma análise completa dos principais pontos que causam prejuízos e adotamos a medida corretiva adequada.</p>
-</article>
-<article class="dcard reveal">
-<div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-<h3>Redução de custos</h3>
-<p>Considerável diminuição de gastos com profissionais nas atividades administrativas e encargos sociais.</p>
-</article>
-<article class="dcard reveal">
-<div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-<h3>Suporte ágil e eficiente</h3>
-<p>Orientações preventivas e suporte estratégico com informações exclusivas em reuniões, por e-mail, site e telefone.</p>
-</article>
-</div>
-<div class="stats reveal">
-<div class="stat"><b data-count="2012">2012</b><span>Ano de fundação</span></div>
-<div class="stat"><b><span data-count="14">14</span><sup>+</sup></b><span>Anos de experiência</span></div>
-<div class="stat"><b><span data-count="5">5</span></b><span>Áreas de assessoria</span></div>
-<div class="stat"><b><span data-count="100">100</span><sup>%</sup></b><span>Compromisso com o cliente</span></div>
-</div>
-</div>
-</section>
-<!-- SERVIÇOS -->
-<section class="services" id="servicos">
-<div class="container">
-<div class="svc-head reveal">
-<div>
-<span class="tag"><i></i>Nossos serviços</span>
-<h2 class="title">Somos exigentes quando<br>o assunto é <span class="grad-text">qualidade</span></h2>
-</div>
-<p class="lead" style="max-width:420px">Do primeiro CNPJ ao balanço anual, cuidamos de toda a rotina contábil para você focar no crescimento do negócio.</p>
-</div>
-<div class="svc-grid">
-<article class="svc reveal">
-<div class="top"><div class="icon" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M8 12V9M12 12V7M16 12v-2"/></svg></div><span class="num">01</span></div>
-<h3>Assessoria Contábil</h3>
-<p>Elaboração de balanços, demonstrativos financeiros, relatórios gerenciais e índices de desempenho do seu negócio, facilitando a tomada de decisão.</p>
-<a href="#contato" class="more">Solicitar proposta →</a>
-</article>
-<article class="svc reveal">
-<div class="top"><div class="icon" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M17 11l2 2 4-4"/></svg></div><span class="num">02</span></div>
-<h3>Assessoria Trabalhista</h3>
-<p>Cuidamos de todo o processo de contratação, da admissão à manutenção e demissão, com acompanhamento preventivo para evitar passivos trabalhistas.</p>
-<a href="#contato" class="more">Solicitar proposta →</a>
-</article>
-<article class="svc reveal">
-<div class="top"><div class="icon" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 7h14M5 7l-3 7a4 4 0 0 0 6 0zM19 7l-3 7a4 4 0 0 0 6 0zM8 21h8"/></svg></div><span class="num">03</span></div>
-<h3>Assessoria Legal</h3>
-<p>Indicamos o melhor enquadramento tributário, viabilidade do negócio, pesquisa de mercado, gestão financeira e os melhores caminhos para otimizar custos e gerar receitas.</p>
-<a href="#contato" class="more">Solicitar proposta →</a>
-</article>
-<article class="svc reveal">
-<div class="top"><div class="icon" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div><span class="num">04</span></div>
-<h3>Assessoria Fiscal</h3>
-<p>Impostos são parte inerente da atividade empresarial. Ajudamos a traçar os melhores caminhos para um planejamento tributário eficiente, com economia nos custos e despesas.</p>
-<a href="#contato" class="more">Solicitar proposta →</a>
-</article>
-<article class="svc reveal">
-<div class="top"><div class="icon" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div><span class="num">05</span></div>
-<h3>Abertura de Empresa</h3>
-<p>Realizamos a abertura, alteração contratual e fechamento de empresas, cuidando de todo o processo burocrático para você.</p>
-<a href="#contato" class="more">Solicitar proposta →</a>
-</article>
-</div>
-</div>
-</section>
-<!-- SOBRE -->
-<section id="sobre">
-<div class="container about-grid">
-<div class="about-visual reveal">
-<img class="about-photo" src="img/sobre.webp" alt="Contador da Conttech atendendo cliente">
-<div class="about-badge"><b>Joinville</b>e região</div>
-<span class="tag dark" style="align-self:flex-start;margin-bottom:18px"><i></i>Desde</span>
-<div class="since">2012</div>
-<p>Uma relação sólida de confiança com clientes e parceiros, construída ano após ano.</p>
-</div>
-<div class="about-text reveal">
-<span class="tag"><i></i>Sobre nós</span>
-<h2 class="title">O diferencial do <span class="grad-text">mercado contábil</span></h2>
-<p>Fundada em 2012, a <strong>Conttech Contadores Associados</strong> construiu ao longo desses anos uma relação sólida de confiança com seus clientes e parceiros, oferecendo os melhores recursos técnicos, praticidade e transparência, além de comprometimento e responsabilidade nas informações e soluções apresentadas.</p>
-<div class="mvv">
-<div class="mv"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
-<div><h4>Missão</h4><p>Realizar um atendimento eficaz, ágil, profissional e ético, fazendo com que todo cliente empreendedor, independentemente do porte e ramo de atividade, prospere em seus negócios à luz da legislação vigente e da responsabilidade social.</p></div></div>
-<div class="mv"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
-<div><h4>Visão</h4><p>Ser referência em Joinville e região como uma empresa prestadora de serviços contábeis atual, tecnológica e comprometida com seus valores.</p></div></div>
-<div class="mv"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5-6.5-4.5L5.5 21l2-7.5L2 9h7z"/></svg></div>
-<div><h4>Valores</h4><p>Ética, transparência, eficiência, agilidade, responsabilidade e comprometimento.</p></div></div>
-</div>
-<div class="skills">
-<div class="skill"><span>Equipe qualificada <em>100%</em></span><i></i></div>
-<div class="skill"><span>Disponibilidade <em>100%</em></span><i></i></div>
-<div class="skill"><span>Organização <em>100%</em></span><i></i></div>
-<div class="skill"><span>Iniciativa <em>100%</em></span><i></i></div>
-</div>
-</div>
-</div>
-</section>
-<!-- NOTÍCIAS -->
-<section class="news" id="noticias">
-<div class="container">
-<div class="svc-head reveal">
-<div>
-<span class="tag"><i></i>Notícias contábeis</span>
-<h2 class="title">Fique informado com as<br><span class="grad-text">últimas notícias</span></h2>
-</div>
-<a href="#" class="btn btn-primary">Ver todas as notícias →</a>
-</div>
-<div class="news-grid">
-<article class="ncard reveal">
-<div class="nthumb" style="background:linear-gradient(135deg,#1d4ed8,#0ea5e9)"><img src="img/noticia-1.webp" alt=""><span class="cat">Trabalhista</span></div>
-<div class="nbody"><time>04/11/2026</time><h3>Quinto dia útil de novembro cai no sábado (7); veja o prazo</h3><p>O quinto dia útil de novembro cai no sábado, dia 7, e esse é o prazo final para o pagamento dos salários de outubro.</p><a href="#">Ler notícia →</a></div>
-</article>
-<article class="ncard reveal">
-<div class="nthumb" style="background:linear-gradient(135deg,#3730a3,#2563eb)"><img src="img/noticia-2.webp" alt=""><span class="cat">Fiscal</span></div>
-<div class="nbody"><time>04/11/2026</time><h3>NFS-e rejeitada: veja o que fazer para corrigir o erro</h3><p>Quando a emissão de uma NFS-e é rejeitada, o primeiro passo não é tentar de novo: é identificar em que etapa a operação falhou.</p><a href="#">Ler notícia →</a></div>
-</article>
-<article class="ncard reveal">
-<div class="nthumb" style="background:linear-gradient(135deg,#0284c7,#4338ca)"><img src="img/noticia-3.webp" alt=""><span class="cat">Tributos</span></div>
-<div class="nbody"><time>04/11/2026</time><h3>ICMS dos combustíveis sobe em fevereiro de 2027</h3><p>O ICMS sobre gasolina, diesel e gás de cozinha aumenta a partir de 1º de fevereiro de 2027, em mudança aprovada pelos estados.</p><a href="#">Ler notícia →</a></div>
-</article>
-</div>
-</div>
-</section>
-<!-- CLIENTES -->
-<section id="clientes" style="padding-bottom:90px">
-<div class="container center reveal">
-<span class="tag"><i></i>Nossos clientes</span>
-<h2 class="title">Empresas que <span class="grad-text">confiam na Conttech</span></h2>
-</div>
-<div class="logos">
-<div class="track">
-<div class="lg">Aramóveis</div><div class="lg">Cebola</div><div class="lg">Areté</div><div class="lg">BOICO</div><div class="lg">Armonia</div><div class="lg">Muito Mais Café</div><div class="lg">Check &amp; Trace</div><div class="lg">Ecoa</div>
-<div class="lg">Aramóveis</div><div class="lg">Cebola</div><div class="lg">Areté</div><div class="lg">BOICO</div><div class="lg">Armonia</div><div class="lg">Muito Mais Café</div><div class="lg">Check &amp; Trace</div><div class="lg">Ecoa</div>
-</div>
-</div>
-</section>
-<!-- LINKS RÁPIDOS -->
-<section id="links" style="padding-top:0">
-<div class="container">
-<div class="quick">
-<a href="#" class="qcard reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div><h4>Área do Cliente</h4><p>Acesse documentos, guias e relatórios.</p></div></a>
-<a href="#" class="qcard reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><div><h4>DAS / MEI</h4><p>Emita a guia mensal do seu MEI.</p></div></a>
-<a href="#" class="qcard reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><div><h4>Coworking</h4><p>Espaço para trabalhar e receber clientes.</p></div></a>
-<a href="#contato" id="trabalhe" class="qcard reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div><div><h4>Trabalhe conosco</h4><p>Envie seu currículo e faça parte do time.</p></div></a>
-</div>
-</div>
-</section>
-<!-- CONTATO -->
-<section class="contact" id="contato">
-<div class="container contact-grid">
-<div class="reveal">
-<span class="tag dark"><i></i>Contato</span>
-<h2 class="title">Vamos conversar sobre<br>a sua empresa?</h2>
-<p class="lead">Fale com a nossa equipe e receba uma proposta sob medida para o seu negócio.</p>
-<div class="cinfo">
-<a class="ci" href="https://wa.me/5547933895320" target="_blank" rel="noopener"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></div><div><small>WhatsApp (apenas mensagens)</small><b>(47) 93389-5320</b></div></a>
-<a class="ci" href="tel:+554735112387"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><small>Telefone fixo para ligações</small><b>(47) 3511-2387</b></div></a>
-<a class="ci" href="mailto:contato@conttechca.com.br"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><small>E-mail</small><b>contato@conttechca.com.br</b></div></a>
-<a class="ci" href="https://maps.google.com/?q=Rua+Urussanga+1217+Bucarein+Joinville+SC" target="_blank" rel="noopener"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><small>Endereço</small><b>Rua Urussanga, 1217, Bucarein, Joinville/SC, 89202-400</b></div></a>
-</div>
-</div>
-<form class="reveal" onsubmit="event.preventDefault();sendWa(this)">
-<h3>Solicite uma proposta</h3>
-<p>Preencha e continue a conversa direto no nosso WhatsApp.</p>
-<div class="frow">
-<div class="field"><label for="n">Nome</label><input id="n" name="nome" required placeholder="Seu nome"></div>
-<div class="field"><label for="t">Telefone</label><input id="t" name="tel" placeholder="(47) 90000-0000"></div>
-</div>
-<div class="field"><label for="e">E-mail</label><input id="e" name="email" type="email" placeholder="voce@empresa.com.br"></div>
-<div class="field"><label for="s">Assunto</label>
-<select id="s" name="assunto"><option>Assessoria Contábil</option><option>Assessoria Trabalhista</option><option>Assessoria Legal</option><option>Assessoria Fiscal</option><option>Abertura de Empresa</option><option>Outro assunto</option></select></div>
-<div class="field"><label for="m">Mensagem</label><textarea id="m" name="msg" placeholder="Conte um pouco sobre a sua empresa"></textarea></div>
-<button class="btn btn-primary" type="submit">Enviar mensagem →</button>
-</form>
-</div>
-</section>
-<footer>
-<div class="container">
-<div class="fgrid">
-<div>
-<a href="#inicio" class="logo"><span class="logo-foot"><img src="img/logo.png" alt="Conttech Contadores Associados" class="logo-img"></span></a>
-<p style="margin-top:18px;max-width:320px">Escritório de contabilidade em Joinville/SC. Atendimento eficaz, ágil, profissional e ético desde 2012.</p>
-<div class="social">
-<a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V7c0-.9.2-1.4 1.6-1.4H17V2.2C16.7 2.1 15.6 2 14.4 2 11.8 2 10 3.6 10 6.6V9H7v3.6h3V22h4v-9.4h3l.5-3.6z"/></svg></a>
-<a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-<a href="https://wa.me/5547933895320" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
-</div>
-</div>
-<div><h5>Institucional</h5><ul><li><a href="#sobre">Sobre nós</a></li><li><a href="#noticias">Notícias</a></li><li><a href="#trabalhe">Trabalhe conosco</a></li><li><a href="#contato">Contato</a></li></ul></div>
-<div><h5>Serviços</h5><ul><li><a href="#servicos">Assessoria Contábil</a></li><li><a href="#servicos">Assessoria Trabalhista</a></li><li><a href="#servicos">Assessoria Fiscal</a></li><li><a href="#servicos">Abertura de Empresa</a></li></ul></div>
-<div><h5>Acesso rápido</h5><ul><li><a href="#">Área do Cliente</a></li><li><a href="#">DAS / MEI</a></li><li><a href="#">Coworking</a></li><li><a href="#links">Links úteis</a></li></ul></div>
-</div>
-<div class="fbottom"><span>© 2026 Conttech Contadores Associados. Todos os direitos reservados.</span><span>Rua Urussanga, 1217, Bucarein, Joinville/SC</span></div>
-</div>
-</footer>
-<a class="wa" href="https://wa.me/5547933895320" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
-</a>
-<script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count,start=end>1000?end-40:0,t0=performance.now();
-(function step(t){const p=Math.min((t-t0)/1400,1);el.textContent=Math.round(start+(end-start)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)})(t0);cio.unobserve(el)}),{threshold:.6});
-document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
-function sendWa(f){const d=new FormData(f);const txt=`Olá! Sou ${d.get('nome')}.\nAssunto: ${d.get('assunto')}\n${d.get('msg')||''}\nE-mail: ${d.get('email')||'-'} | Tel: ${d.get('tel')||'-'}`;
-window.open('https://wa.me/5547933895320?text='+encodeURIComponent(txt),'_blank')}
-</script>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Nossos clientes</span><h2>Empresas que <span class="serif">confiam</span> na Conttech</h2></div>
+    <p>Atendemos empresas de diversos portes e segmentos em Joinville e região.</p>
+  </div>
+  <div class="clients rv"><a href="https://www.instagram.com/ironmaker.cross.musculacao/" target="_blank" rel="noopener">Iron Maker Cross & Musculação</a><a href="https://grupotowers.com.br" target="_blank" rel="noopener">Grupo Towers</a><a href="https://aramoveisaramados.com.br" target="_blank" rel="noopener">Ará Móveis Aramados</a><a href="https://www.instagram.com/cebolaadesivos/" target="_blank" rel="noopener">Cebola Adesivos</a><a href="https://www.instagram.com/aretelinguas/" target="_blank" rel="noopener">Arete Línguas</a><a href="https://boico.com.br" target="_blank" rel="noopener">Boico</a><a href="https://armoniaconsultoria.com.br" target="_blank" rel="noopener">Armonia Consultoria</a><a href="https://muitomaiscafe.com" target="_blank" rel="noopener">Muito Mais Café</a><a href="https://taggo.one/felipebeckerpsiquiatra" target="_blank" rel="noopener">Dr. Felipe Becker – Psiquiatra</a><a href="https://checkandtrace.com/pt/" target="_blank" rel="noopener">Check and Trace</a><a href="https://ecoaenergias.com.br" target="_blank" rel="noopener">Ecoa Energias</a><a href="https://neurovie.org" target="_blank" rel="noopener">Neurovie</a><a href="https://peritobombas.com.br" target="_blank" rel="noopener">Perito Bombas</a><a href="https://pwmdobrasil.com.br" target="_blank" rel="noopener">PWM do Brasil</a><a href="https://grupoelev.com" target="_blank" rel="noopener">Grupo Elev</a><a href="https://estanvile.com.br" target="_blank" rel="noopener">Estanvile</a><a href="https://odafitnessinstituto.com" target="_blank" rel="noopener">ODA Fitness Instituto</a></div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <div class="cta-box rv">
+    <div>
+      <span class="eyebrow">Fale com a gente</span>
+      <h2 style="margin:16px 0 20px">Vamos cuidar da sua <span class="serif">contabilidade</span>?</h2>
+      <p class="lead" style="font-size:17px">Converse com a nossa equipe e descubra a melhor solução para a sua empresa.</p>
+      <div class="hero-actions" style="margin-top:28px">
+        <a class="btn btn-accent" href="https://api.whatsapp.com/send?phone=5547933895320&text=Ol%C3%A1,%20Conttech%20Contadores%20Associados!%20Encontrei%20seu%20contato%20no%20site." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.6A11.8 11.8 0 0 0 23.8 12c0-3.2-1.2-6.1-3.4-8.4z"/></svg> Chamar no WhatsApp</a>
+        <a class="btn btn-line" href="contato.html">Enviar mensagem</a>
+      </div>
+    </div>
+    <div class="cta-info">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-6.2A8 8 0 1 1 21 12z"/></svg><span><small>WhatsApp (somente mensagens)</small><b>(47) 93389-5320</b></span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone fixo (ligações)</small><b>(47) 3511-2387</b></span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>Horário de atendimento</small><b>Seg. a Sex., 08:00 às 12:00 e 13:30 às 18:00</b></span></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap">
+  <div class="footer-top">
+    <div>
+      <a class="f-logo" href="index.html"><img src="img/logo.png" alt="Conttech Contadores Associados"></a>
+      <p>Muito mais que contabilidade: soluções completas para a sua empresa, desde 2012 em Joinville e região.</p>
+      <div class="social">
+        <a href="https://www.instagram.com/conttechca/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/ecforgcont/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.6c0-.9.6-1.1 1-1.1h2.6V1.6L14.1 1.6C10.3 1.6 9.5 4.4 9.5 6.2v2.3H7v4h2.5V22.4h4.5V12.5h3.3l.5-4z"/></svg></a>
+        <a href="https://api.whatsapp.com/send?phone=5547933895320&text=Ol%C3%A1,%20Conttech%20Contadores%20Associados!%20Encontrei%20seu%20contato%20no%20site." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.6A11.8 11.8 0 0 0 23.8 12c0-3.2-1.2-6.1-3.4-8.4z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Empresa</h4>
+      <ul><li><a href="sobre.html">Sobre nós</a></li><li><a href="servicos.html">Serviços</a></li><li><a href="links.html">Links úteis</a></li><li><a href="trabalhe-conosco.html">Trabalhe conosco</a></li><li><a href="contato.html">Contato</a></li></ul>
+    </div>
+    <div>
+      <h4>Área do Cliente</h4>
+      <ul><li><a href="portal.html">Portal do Cliente</a></li><li><a href="aplicativo.html">Aplicativo</a></li><li><a href="emissor.html">Emissor de Notas</a></li><li><a href="http://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao" target="_blank" rel="noopener">DAS / MEI</a></li></ul>
+    </div>
+    <div>
+      <h4>Fale conosco</h4>
+      <ul><li><a href="tel:+554735112387">(47) 3511-2387</a></li><li><a href="https://api.whatsapp.com/send?phone=5547933895320&text=Ol%C3%A1,%20Conttech%20Contadores%20Associados!%20Encontrei%20seu%20contato%20no%20site." target="_blank" rel="noopener">WhatsApp (47) 93389-5320</a></li><li><a href="mailto:contato@conttechca.com.br">contato@conttechca.com.br</a></li><li>Rua Urussanga, 1217, Bucarein, Joinville/SC, CEP 89202-400</li><li>Seg. a Sex., 08:00 às 12:00 e 13:30 às 18:00</li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Conttech Contadores Associados. Todos os direitos reservados.</span>
+    <nav><a href="https://conttechca.com.br/politicadeprivacidade" target="_blank" rel="noopener">Política de Privacidade</a><a href="https://conttechca.com.br/termosdeuso" target="_blank" rel="noopener">Termos de Uso</a></nav>
+  </div>
+</div></footer>
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=5547933895320&text=Ol%C3%A1,%20Conttech%20Contadores%20Associados!%20Encontrei%20seu%20contato%20no%20site." target="_blank" rel="noopener" aria-label="Fale no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.6A11.8 11.8 0 0 0 23.8 12c0-3.2-1.2-6.1-3.4-8.4z"/></svg></a>
+<script src="assets/main.js"></script>
 </body>
 </html>
